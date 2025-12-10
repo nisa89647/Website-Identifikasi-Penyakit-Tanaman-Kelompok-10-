@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Identifikasi Penyakit Tanaman</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Sistem Identifikasi Penyakit Tanaman</h1>
+        <p>Pilih tanaman dan beberapa gejala untuk mengetahui kemungkinan penyakit</p>
+    </header>
+
+    <section class="container">
+        <div class="card">
+            <h2>Form Identifikasi</h2>
+
+            <label>Nama Tanaman</label>
+            <select id="namaTanaman">
+            <option value="">Pilih tanaman...</option>
+            <option value="padi">Padi</option>
+            <option value="tomat">Tomat</option>
+            <option value="cabai">Cabai</option>
+        </select>
+
+            <label>Pilih Gejala (bisa lebih dari satu)</label>
+            <select id="gejalaSelect" multiple size="6">
+            <option value="daun menguning">Daun menguning</option>
+            <option value="bercak coklat">Bercak coklat</option>
+            <option value="layu">Layu</option>
+            <option value="tepung putih">Tepung putih (embun tepung)</option>
+            <option value="akar busuk">Akar busuk</option>
+            <option value="bercak hitam">Bercak hitam</option>
+        </select>
+
+            <button onclick="identifikasi()">Identifikasi Penyakit</button>
+
+            <div id="output" class="hasil"></div>
+        </div>
+
+        <div class="card">
+            <h2>Cara Menggunakan</h2>
+            <p>1. Pilih jenis tanaman</p>
+            <p>2. Pilih satu atau lebih gejala dengan menahan tombol CTRL pada komputer atau sentuh multipilih di HP</p>
+            <p>3. Hasil akan memunculkan penyakit dengan kecocokan gejala terbanyak</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>Dibuat oleh Kelompok 10</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
